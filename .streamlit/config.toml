@@ -1,0 +1,33 @@
+# Theme for Eric's Wonderland.
+# Streamlit reads this file automatically when the app starts.
+# The colours are based on the banner: an indigo evening sky and golden lamps.
+#
+# To switch themes in the app: open the ⋮ menu (top right) -> Settings,
+# then choose Light, Dark or "Use system setting".
+
+# ---------- Both themes ----------
+[theme]
+baseRadius = "10px"   # roundness of corners
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap"
+
+# ---------- Light theme: lavender morning ----------
+[theme.light]
+primaryColor = "#4C47C9"                # indigo: main buttons, selected items, progress bar
+backgroundColor = "#F7F6FC"             # page background (light lavender)
+secondaryBackgroundColor = "#ECEAF8"    # input boxes
+textColor = "#1F1D3A"                   # text (deep navy)
+borderColor = "#DCD9EE"                 # box borders
+linkColor = "#4C47C9"                   # links
+orangeColor = "#D9902A"                 # gold accent text and badges
+greenColor = "#2E9E6B"                  # finished timeline steps
+
+# ---------- Dark theme: snowy night ----------
+[theme.dark]
+primaryColor = "#8C86FF"                # lighter indigo to stand out on dark
+backgroundColor = "#14132B"             # page background (night sky)
+secondaryBackgroundColor = "#22204A"    # input boxes
+textColor = "#ECEBFA"                   # text (soft white)
+borderColor = "#34315E"                 # box borders
+linkColor = "#8C86FF"                   # links
+orangeColor = "#F2B544"                 # brighter gold, like lamps at night
+greenColor = "#4CC38A"                  # finished timeline steps
